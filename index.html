@@ -1,0 +1,1420 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻舞小梅广场舞自频道_广场舞教学分解动作_中老年健身舞曲合集</title>
+<meta name="description" content="轻舞小梅广场舞自频道收录原创广场舞教学分解动作、中老年健身舞曲合集与队形编排示范，含新舞首发、慢速口令教学、节拍训练与舞队排练方案，适合社区舞队领队与零基础学员跟练。">
+<meta name="keywords" content="广场舞教学分解动作,中老年健身舞曲,舞队队形编排,慢速口令教学,社区舞队排练">
+<style>
+:root{
+  --rose:#c8365c;
+  --rose-deep:#9e2444;
+  --gold:#e0a13a;
+  --gold-soft:#f6e3bd;
+  --ink:#221c1f;
+  --ink-2:#4a3f44;
+  --ink-3:#7b6d73;
+  --line:#e8dde1;
+  --bg:#fdf9f8;
+  --panel:#ffffff;
+  --panel-2:#fbeeef;
+  --shadow:0 2px 10px rgba(88,32,48,.07);
+  --shadow-lg:0 10px 30px rgba(88,32,48,.12);
+  --r:14px;
+  --r-sm:8px;
+  --ann-h:38px;
+  --head-h:64px;
+  --stick:calc(var(--ann-h) + var(--head-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--rose-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+ul,ol{margin:0 0 .8em;padding-left:1.2em}
+li{margin:.25em 0}
+[data-anchor]{scroll-margin-top:calc(var(--stick) + 16px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.ann{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,var(--rose-deep),var(--rose) 55%,#d95a76);
+  color:#fff;font-size:13px;
+  display:flex;align-items:center;
+}
+.ann-in{
+  width:100%;max-width:1360px;margin:0 auto;padding:0 18px;
+  display:flex;align-items:center;gap:10px;overflow:hidden;
+}
+.ann-tag{
+  flex:0 0 auto;background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.4);
+  padding:1px 8px;border-radius:20px;font-size:11.5px;letter-spacing:.5px;
+}
+.ann-text{
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  opacity:.97;
+}
+.ann-text b{font-weight:600;color:#ffe9b8}
+.ann-more{margin-left:auto;flex:0 0 auto;color:#fff;font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.5)}
+.ann-more:hover{text-decoration:none;color:#ffe9b8}
+
+/* ============ 页头 ============ */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(253,249,248,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:1360px;margin:0 auto;height:100%;padding:0 18px;
+  display:flex;align-items:center;gap:16px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand svg{width:38px;height:38px;flex:0 0 auto}
+.brand-name{
+  font-size:18px;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  white-space:nowrap;
+}
+.brand-name span{color:var(--rose)}
+.nav{display:flex;align-items:center;gap:2px;margin-left:6px;flex:1 1 auto;min-width:0;overflow:hidden}
+.nav a{
+  flex:0 0 auto;color:var(--ink-2);font-size:14px;padding:6px 10px;border-radius:var(--r-sm);
+  white-space:nowrap;
+}
+.nav a:hover{background:var(--panel-2);color:var(--rose-deep);text-decoration:none}
+.head-act{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.search{
+  display:flex;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:20px;padding:3px 4px 3px 12px;
+}
+.search input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:13px;width:126px;color:var(--ink);
+}
+.search button{
+  border:0;cursor:pointer;background:var(--rose);color:#fff;font:inherit;font-size:12.5px;
+  padding:4px 12px;border-radius:16px;
+}
+.search button:hover{background:var(--rose-deep)}
+.btn-ghost{
+  border:1px solid var(--rose);color:var(--rose-deep);background:#fff;
+  font:inherit;font-size:13px;padding:5px 14px;border-radius:20px;cursor:pointer;
+}
+.btn-ghost:hover{background:var(--panel-2)}
+.menu-btn{display:none}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 88% -30%, #ffe6ea 0%, transparent 70%),
+    linear-gradient(160deg,#fff6f4 0%,#fdf9f8 55%,#fbf2e8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:1360px;margin:0 auto;padding:44px 18px 40px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:36px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  background:#fff;border:1px solid var(--gold-soft);color:var(--rose-deep);
+  font-size:12.5px;padding:3px 12px;border-radius:20px;margin-bottom:14px;
+  box-shadow:var(--shadow);
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--rose);display:inline-block}
+h1{
+  font-size:clamp(28px,3.6vw,44px);
+  letter-spacing:1px;color:var(--ink);
+  margin-bottom:14px;
+}
+h1 em{
+  font-style:normal;color:var(--rose);
+  background:linear-gradient(180deg,transparent 62%,#f9d3dc 62%);
+  padding:0 2px;
+}
+.hero-lead{
+  font-size:15.5px;color:var(--ink-2);max-width:38em;margin-bottom:18px;
+}
+.hero-lead b{color:var(--rose-deep)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.btn-main{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--rose),var(--rose-deep));
+  color:#fff;font-size:14.5px;font-weight:600;
+  padding:10px 24px;border-radius:26px;box-shadow:0 6px 18px rgba(200,54,92,.28);
+  border:0;cursor:pointer;font-family:inherit;
+}
+.btn-main:hover{text-decoration:none;transform:translateY(-1px);transition:.2s}
+.btn-sec{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;color:var(--rose-deep);font-size:14.5px;font-weight:600;
+  padding:10px 22px;border-radius:26px;border:1px solid #efc9d3;
+}
+.btn-sec:hover{text-decoration:none;background:var(--panel-2)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:26px;border-top:1px dashed #e7cfd5;padding-top:16px;
+}
+.hero-stats div{font-size:12.5px;color:var(--ink-3)}
+.hero-stats strong{
+  display:block;font-size:20px;color:var(--rose-deep);font-weight:800;line-height:1.2;
+}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 30px rgba(158,36,68,.13))}
+.float-card{
+  position:absolute;background:#fff;border-radius:12px;box-shadow:var(--shadow-lg);
+  padding:8px 12px;font-size:12px;color:var(--ink-2);border:1px solid var(--line);
+}
+.fc1{left:-6px;top:14%;}
+.fc1 b{color:var(--rose-deep)}
+.fc2{right:2%;bottom:8%;}
+.fc2 b{color:var(--gold);font-size:14px}
+
+/* ============ 主体布局：左侧单栏 ============ */
+.wrap{
+  max-width:1360px;margin:0 auto;padding:0 18px;
+  display:grid;grid-template-columns:216px minmax(0,1fr);
+  gap:30px;align-items:start;
+}
+.side{
+  position:sticky;top:calc(var(--stick) + 18px);
+  padding:18px 0 30px;
+}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);overflow:hidden;margin-bottom:16px;
+}
+.side-card h2{
+  font-size:13px;letter-spacing:1.5px;color:var(--ink-3);font-weight:700;
+  padding:12px 14px 8px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:7px;
+}
+.side-card h2::before{content:"";width:3px;height:13px;background:var(--rose);border-radius:2px}
+.side-list{list-style:none;margin:0;padding:6px 0}
+.side-list li{margin:0}
+.side-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 14px;font-size:13.5px;color:var(--ink-2);
+}
+.side-list a:hover{background:var(--panel-2);color:var(--rose-deep);text-decoration:none}
+.side-list span{font-size:11px;color:var(--ink-3);background:#f7eef0;border-radius:10px;padding:0 7px}
+.side-note{padding:12px 14px;font-size:12px;color:var(--ink-3);line-height:1.6}
+.side-note b{color:var(--rose-deep)}
+
+.main{padding:30px 0 50px;min-width:0}
+
+/* ============ 区块通用 ============ */
+.sec{margin-bottom:44px}
+.sec-head{margin-bottom:16px}
+.sec-kicker{
+  font-size:11.5px;letter-spacing:2px;color:var(--gold);
+  font-weight:700;text-transform:uppercase;margin-bottom:4px;
+}
+.sec-head h2{
+  font-size:21px;letter-spacing:.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.sec-head h2 small{
+  font-size:12px;font-weight:500;color:var(--ink-3);letter-spacing:0;
+}
+.sec-desc{font-size:13.5px;color:var(--ink-3);margin-top:5px;max-width:52em}
+.rule{height:1px;background:linear-gradient(90deg,var(--rose) 0,var(--line) 22%,var(--line) 100%);margin:10px 0 0}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:22px 24px;box-shadow:var(--shadow);
+  border-left:4px solid var(--rose);
+}
+.overview p{font-size:14.5px;color:var(--ink-2)}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:var(--rose-deep)}
+
+/* 精选卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px;
+}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:.18s;
+}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:#eccbd3}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#f3e6e9}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;left:8px;top:8px;background:rgba(158,36,68,.9);color:#fff;
+  font-size:11px;padding:2px 9px;border-radius:12px;letter-spacing:.5px;
+}
+.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15px;line-height:1.45}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--rose-deep);text-decoration:none}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;color:var(--ink-3);background:#f8f1f2;border:1px solid #f0e2e5;
+  padding:1px 8px;border-radius:10px;
+}
+.tag.gold{color:#8a5d11;background:#fdf4e2;border-color:#f2e1bd}
+.card-note{font-size:12.8px;color:var(--ink-2);line-height:1.65;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;
+}
+.card-meta .hot{color:var(--rose);font-weight:600}
+.stars{color:var(--gold);letter-spacing:1px}
+
+/* 动态列表 */
+.feed{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.feed-item{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;
+  gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);
+}
+.feed-item:last-child{border-bottom:0}
+.feed-item:hover{background:#fdf6f7}
+.feed-time{font-size:11.5px;color:var(--ink-3);text-align:left;line-height:1.4}
+.feed-time b{display:block;color:var(--rose-deep);font-size:12.5px}
+.feed-main{min-width:0}
+.feed-main h4{font-size:14px;font-weight:600;margin-bottom:2px}
+.feed-main h4 a{color:var(--ink)}
+.feed-main h4 a:hover{color:var(--rose-deep);text-decoration:none}
+.feed-main p{font-size:12.5px;color:var(--ink-3);margin:0;line-height:1.6}
+.feed-tag{
+  font-size:11px;padding:2px 9px;border-radius:10px;white-space:nowrap;
+  background:#f8f1f2;color:var(--rose-deep);border:1px solid #f0dde1;
+}
+.feed-tag.new{background:#fdf4e2;color:#8a5d11;border-color:#f2e1bd}
+
+/* 分类入口 */
+.cat-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;
+}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:13px 14px;box-shadow:var(--shadow);display:block;
+  transition:.16s;
+}
+.cat:hover{text-decoration:none;border-color:#e6bfc9;background:linear-gradient(160deg,#fff,#fdf4f5)}
+.cat b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:3px}
+.cat span{font-size:12px;color:var(--ink-3);line-height:1.55;display:block}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 28px;box-shadow:var(--shadow);
+}
+.deep h3{
+  font-size:17px;margin:24px 0 8px;padding-left:11px;position:relative;color:var(--ink);
+}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:3px;
+  background:linear-gradient(180deg,var(--rose),var(--gold));border-radius:2px;
+}
+.deep p{font-size:14.5px;color:var(--ink-2)}
+.deep ul,.deep ol{font-size:14.5px;color:var(--ink-2)}
+.deep li b{color:var(--rose-deep)}
+.deep blockquote{
+  margin:16px 0;padding:12px 18px;background:var(--panel-2);
+  border-left:3px solid var(--gold);border-radius:0 var(--r-sm) var(--r-sm) 0;
+  font-size:14px;color:var(--ink-2);
+}
+.deep blockquote p:last-child{margin-bottom:0}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{
+  counter-increment:s;position:relative;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 18px 15px 60px;box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  position:absolute;left:16px;top:15px;
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:700;letter-spacing:.5px;
+}
+.step h4{font-size:15px;margin-bottom:5px}
+.step p{font-size:13.5px;color:var(--ink-2);margin:0}
+
+/* 对照面板 */
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:18px;box-shadow:var(--shadow);
+}
+.compare-col h4{
+  font-size:14.5px;margin-bottom:8px;padding-bottom:7px;border-bottom:2px solid var(--rose);
+  color:var(--rose-deep);
+}
+.compare-col.b h4{border-bottom-color:var(--gold);color:#8a5d11}
+.compare-col ul{padding-left:1.1em;font-size:13.5px;color:var(--ink-2);margin:0}
+.compare-col li{margin:.35em 0}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+details.fq{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+details.fq summary{
+  cursor:pointer;padding:12px 16px;font-size:14.5px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;align-items:center;gap:9px;
+}
+details.fq summary::-webkit-details-marker{display:none}
+details.fq summary::before{
+  content:"Q";flex:0 0 auto;width:20px;height:20px;border-radius:5px;
+  background:var(--panel-2);color:var(--rose-deep);
+  font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+details.fq[open] summary{background:#fdf6f7;border-bottom:1px solid var(--line)}
+details.fq .ans{padding:12px 16px 14px 45px;font-size:13.8px;color:var(--ink-2)}
+details.fq .ans p:last-child{margin-bottom:0}
+
+/* 评论 */
+.cm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.cm{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:13px 15px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;
+}
+.cm-top{display:flex;align-items:center;gap:8px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;background:linear-gradient(135deg,#d0607c,#a83050);
+}
+.cm-name{font-size:13px;font-weight:600;color:var(--ink)}
+.cm-time{margin-left:auto;font-size:11px;color:var(--ink-3)}
+.cm p{font-size:13.3px;color:var(--ink-2);margin:0;line-height:1.68}
+.cm .ref{font-size:11.5px;color:var(--rose-deep);background:#fbf0f2;border-radius:10px;padding:1px 8px;align-self:flex-start}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.news-item img{width:100%;height:100%;object-fit:cover;min-height:96px}
+.news-body{padding:12px 16px 13px 0;min-width:0}
+.news-body h4{font-size:14.5px;margin-bottom:4px}
+.news-body h4 a{color:var(--ink)}
+.news-body h4 a:hover{color:var(--rose-deep);text-decoration:none}
+.news-body p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.65}
+.news-date{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.5px;margin-bottom:2px}
+
+/* 相关推荐 标签索引 */
+.tagcloud{display:flex;flex-wrap:wrap;gap:8px}
+.tagcloud a{
+  font-size:13px;padding:6px 14px;border-radius:20px;background:#fff;
+  border:1px solid var(--line);color:var(--ink-2);box-shadow:var(--shadow);
+}
+.tagcloud a:hover{background:var(--panel-2);color:var(--rose-deep);border-color:#eccbd3;text-decoration:none}
+.tagcloud a b{color:var(--rose);font-weight:600}
+
+/* 榜单 */
+.rank{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.rank-row{
+  display:grid;grid-template-columns:36px minmax(0,1fr) 92px;gap:10px;align-items:center;
+  padding:11px 16px;border-bottom:1px solid var(--line);
+}
+.rank-row:last-child{border-bottom:0}
+.rank-row:hover{background:#fdf6f7}
+.rank-no{
+  font-size:15px;font-weight:800;color:var(--ink-3);font-style:italic;
+}
+.rank-row:nth-child(1) .rank-no{color:var(--rose)}
+.rank-row:nth-child(2) .rank-no{color:#d0607c}
+.rank-row:nth-child(3) .rank-no{color:var(--gold)}
+.rank-name{min-width:0}
+.rank-name b{font-size:14px;display:block;color:var(--ink)}
+.rank-name span{font-size:11.5px;color:var(--ink-3)}
+.rank-bar{height:5px;background:#f4e9eb;border-radius:6px;overflow:hidden}
+.rank-bar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--rose))}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:18px;background:var(--panel);border:1px dashed #e2c7ce;
+  border-radius:var(--r-sm);color:var(--ink-3);font-size:13.5px;margin-top:12px;
+}
+.no-result.show{display:block}
+.hidden{display:none !important}
+
+/* 页尾 */
+.foot{
+  background:linear-gradient(180deg,#2a2125,#1f181b);
+  color:#d9ccd1;margin-top:20px;
+}
+.foot-in{max-width:1360px;margin:0 auto;padding:38px 18px 0}
+.foot-grid{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:26px;
+  padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1);
+}
+.foot h4{font-size:13px;color:#fff;letter-spacing:1px;margin-bottom:10px}
+.foot ul{list-style:none;margin:0;padding:0;font-size:12.8px}
+.foot li{margin:.42em 0}
+.foot a{color:#c9b8be}
+.foot a:hover{color:#f0c9d4;text-decoration:none}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.foot-brand svg{width:34px;height:34px}
+.foot-brand b{font-size:16px;color:#fff}
+.foot-about{font-size:12.7px;line-height:1.75;color:#a99ba1;max-width:30em}
+.foot-meta{
+  padding:16px 0 24px;font-size:12px;color:#8d8085;display:flex;flex-wrap:wrap;gap:10px 22px;
+  justify-content:space-between;
+}
+.foot-meta p{margin:0}
+.foot-meta span{color:#b9a9af}
+
+/* 响应式 */
+@media (max-width:1100px){
+  .nav a{padding:6px 7px;font-size:13.3px}
+  .hero-in{gap:24px}
+}
+@media (max-width:1024px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+  .side{position:static;padding:0;order:2}
+  .side-card{margin-bottom:14px}
+  .main{order:1;padding-top:24px}
+  .hero-in{grid-template-columns:1fr;padding:32px 18px 30px}
+  .hero-visual{max-width:520px;margin:0 auto;order:-1}
+  .fc1,.fc2{font-size:11.5px}
+  .nav{display:none}
+  .menu-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:36px;height:36px;border:1px solid var(--line);background:#fff;border-radius:9px;
+    cursor:pointer;font-size:16px;color:var(--ink-2);
+  }
+  .head-act .search input{width:96px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .compare{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  :root{--head-h:58px;--ann-h:34px}
+  .ann-in{padding:0 12px;gap:7px}
+  .ann-more{display:none}
+  .ann-text{font-size:12px}
+  .head-in{padding:0 12px;gap:8px}
+  .brand-name{font-size:15.5px}
+  .brand svg{width:32px;height:32px}
+  .head-act .search{display:none}
+  .wrap{padding:0 12px}
+  .hero-in{padding:24px 12px 26px}
+  h1{font-size:26px}
+  .hero-stats{gap:18px}
+  .hero-stats strong{font-size:17px}
+  .deep{padding:18px 16px}
+  .overview{padding:16px}
+  .card-grid{grid-template-columns:1fr 1fr;gap:11px}
+  .card-body{padding:10px 11px 12px}
+  .card-body h3{font-size:13.5px}
+  .card-note{font-size:12px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .feed-item{grid-template-columns:minmax(0,1fr) auto;padding:10px 12px;gap:8px}
+  .feed-time{grid-column:1/-1;display:flex;gap:8px;align-items:baseline}
+  .feed-time b{display:inline}
+  .cm-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr)}
+  .news-body{padding:10px 12px 11px 0}
+  .rank-row{grid-template-columns:30px minmax(0,1fr) 74px;padding:10px 12px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:20px}
+  .foot-in{padding:28px 12px 0}
+  .step{padding:14px 14px 14px 54px}
+  .step::before{left:12px;width:28px;height:28px;font-size:12px}
+  details.fq .ans{padding:11px 14px 13px 14px}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="ann" role="region" aria-label="更新公告">
+  <div class="ann-in">
+    <span class="ann-tag">今日更新</span>
+    <span class="ann-text">11 月 25 日新增 <b>《映山红》16 步慢速口令教学</b>，本周共上新 9 支分解动作、3 套队形编排，秋季舞曲合集已补至 42 首</span>
+    <a class="ann-more" href="#zuixin">查看全部更新 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="轻舞小梅广场舞自频道首页">
+      <svg viewBox="0 0 48 48" role="img" aria-label="轻舞小梅品牌图形">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e0557a"/><stop offset="1" stop-color="#9e2444"/>
+          </linearGradient>
+        </defs>
+        <circle cx="24" cy="24" r="22" fill="url(#lg1)"/>
+        <path d="M24 12c3.2 3.6 5 7 5 10.4 0 3.1-2.2 5.6-5 5.6s-5-2.5-5-5.6c0-3.4 1.8-6.8 5-10.4z" fill="#fbe3ea"/>
+        <path d="M14 27c3 .4 5.6 1.6 7.3 3.3M34 27c-3 .4-5.6 1.6-7.3 3.3" stroke="#f6d79b" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <circle cx="24" cy="32.6" r="3.1" fill="#f6d79b"/>
+      </svg>
+      <span class="brand-name">轻舞小梅<span>广场舞</span>自频道</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#gaishu">频道概览</a>
+      <a href="#jingxuan">精选教学</a>
+      <a href="#zuixin">最新更新</a>
+      <a href="#fenlei">舞种分类</a>
+      <a href="#jiedu">深度解析</a>
+      <a href="#zhinan">跟练指南</a>
+      <a href="#wenda">常见问答</a>
+      <a href="#pinglun">舞友评论</a>
+      <a href="#zixun">舞队资讯</a>
+      <a href="#tuijian">延伸推荐</a>
+      <a href="#bangdan">热门榜单</a>
+    </nav>
+    <div class="head-act">
+      <form class="search" role="search" onsubmit="return false;">
+        <input id="q" type="search" placeholder="搜舞曲 / 教学" aria-label="搜索舞曲或教学内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="hero-badge"><i></i>每周三、周六更新慢速口令教学</span>
+      <h1>轻舞小梅广场舞自频道</h1>
+      <p class="hero-lead">一支由社区舞队领队小梅主理的原创广场舞教学频道。这里把一支舞拆成<b>完整示范、慢速口令、分解动作、队形走位</b>四层内容，配节拍计数与替换步法，方便零基础学员在家跟练、舞队领队直接拿去排练。</p>
+      <div class="hero-cta">
+        <a class="btn-main" href="#jingxuan">进入精选教学 →</a>
+        <a class="btn-sec" href="#zuixin">看今日更新</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>486</strong>支分解教学</div>
+        <div><strong>42</strong>首秋季舞曲</div>
+        <div><strong>9</strong>套队形编排</div>
+        <div><strong>7 年</strong>持续更新</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 400" role="img" aria-label="广场舞队形与节拍示意插画">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffeef1"/><stop offset="1" stop-color="#fdf7ef"/>
+          </linearGradient>
+          <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e0557a"/><stop offset="1" stop-color="#9e2444"/>
+          </linearGradient>
+          <linearGradient id="dress2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f0b95c"/><stop offset="1" stop-color="#d98f28"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="520" height="400" rx="22" fill="url(#sky)"/>
+        <!-- 地面 -->
+        <ellipse cx="260" cy="330" rx="215" ry="42" fill="#f7e2e6" opacity=".8"/>
+        <ellipse cx="260" cy="330" rx="150" ry="26" fill="#efd0d7" opacity=".65"/>
+        <!-- 节拍圈 -->
+        <circle cx="260" cy="196" r="128" fill="none" stroke="#f2cdd6" stroke-width="2" stroke-dasharray="6 10"/>
+        <circle cx="260" cy="196" r="96" fill="none" stroke="#f6e0c4" stroke-width="2" stroke-dasharray="3 9"/>
+        <!-- 中心舞者 -->
+        <g>
+          <circle cx="260" cy="112" r="17" fill="#f6d3c0"/>
+          <path d="M243 106c3-11 11-16 17-16s14 5 17 16c-6-4-11-5-17-5s-11 1-17 5z" fill="#3a2a2f"/>
+          <path d="M260 130c-16 0-26 11-26 26 0 20 6 40 6 54h40c0-14 6-34 6-54 0-15-10-26-26-26z" fill="url(#dress)"/>
+          <path d="M234 158c-12 6-20 14-22 24M286 158c12 6 20 14 22 24" stroke="#f6d3c0" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M244 210c-4 22-8 38-10 52M276 210c4 22 8 38 10 52" stroke="#f6d3c0" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M258 168c10 4 18 10 24 18" stroke="#fbe3ea" stroke-width="3" fill="none" opacity=".8"/>
+        </g>
+        <!-- 左侧舞者 -->
+        <g opacity=".95">
+          <circle cx="120" cy="176" r="13" fill="#f6d3c0"/>
+          <path d="M107 172c2-8 8-12 13-12s11 4 13 12c-5-3-8-4-13-4s-8 1-13 4z" fill="#3a2a2f"/>
+          <path d="M120 190c-12 0-19 8-19 19 0 15 4 29 4 39h30c0-10 4-24 4-39 0-11-7-19-19-19z" fill="url(#dress2)"/>
+          <path d="M101 212c-9 5-15 11-16 18M139 212c9 5 15 11 16 18" stroke="#f6d3c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M108 248c-3 15-6 26-7 36M132 248c3 15 6 26 7 36" stroke="#f6d3c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+        </g>
+        <!-- 右侧舞者 -->
+        <g opacity=".95">
+          <circle cx="400" cy="176" r="13" fill="#f6d3c0"/>
+          <path d="M387 172c2-8 8-12 13-12s11 4 13 12c-5-3-8-4-13-4s-8 1-13 4z" fill="#3a2a2f"/>
+          <path d="M400 190c-12 0-19 8-19 19 0 15 4 29 4 39h30c0-10 4-24 4-39 0-11-7-19-19-19z" fill="url(#dress2)"/>
+          <path d="M381 212c-9 5-15 11-16 18M419 212c9 5 15 11 16 18" stroke="#f6d3c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M388 248c-3 15-6 26-7 36M412 248c3 15 6 26 7 36" stroke="#f6d3c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+        </g>
+        <!-- 节拍数字 -->
+        <g font-family="system-ui" font-weight="700" fill="#c8365c" opacity=".55">
+          <text x="252" y="44" font-size="15">1</text>
+          <text x="372" y="86" font-size="13">2</text>
+          <text x="394" y="205" font-size="13">3</text>
+          <text x="356" y="322" font-size="13">4</text>
+          <text x="150" y="322" font-size="13">5</text>
+          <text x="112" y="205" font-size="13">6</text>
+          <text x="136" y="86" font-size="13">7</text>
+        </g>
+      </svg>
+      <div class="float-card fc1">今日新增 · <b>16 步慢速口令</b></div>
+      <div class="float-card fc2">节拍 <b>128 BPM</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体：左侧单栏 -->
+<div class="wrap">
+
+  <!-- 左侧频道栏 -->
+  <aside class="side" aria-label="频道导航与快捷入口">
+    <div class="side-card">
+      <h2>频道分类</h2>
+      <ul class="side-list">
+        <li><a href="#fenlei">慢速口令教学 <span>148</span></a></li>
+        <li><a href="#fenlei">分解动作教学 <span>126</span></a></li>
+        <li><a href="#fenlei">队形编排示范 <span>63</span></a></li>
+        <li><a href="#fenlei">中老年健身舞曲 <span>42</span></a></li>
+        <li><a href="#fenlei">民族风广场舞 <span>78</span></a></li>
+        <li><a href="#fenlei">节拍与步法训练 <span>29</span></a></li>
+        <li><a href="#fenlei">双人/对跳组合 <span>34</span></a></li>
+        <li><a href="#fenlei">舞队排练方案 <span>18</span></a></li>
+      </ul>
+    </div>
+    <div class="side-card">
+      <h2>本周节奏</h2>
+      <div class="side-note">
+        <b>周三</b> 慢速口令上新<br>
+        <b>周六</b> 完整示范 + 队形<br>
+        <b>周日</b> 舞友跟练答疑<br>
+        今日已更新 9 支分解动作，秋季舞曲合集补至 42 首。
+      </div>
+    </div>
+    <div class="side-card">
+      <h2>热门舞曲</h2>
+      <ul class="side-list">
+        <li><a href="#bangdan">映山红 <span>1</span></a></li>
+        <li><a href="#bangdan">又见山里红 <span>2</span></a></li>
+        <li><a href="#bangdan">最炫民族风 <span>3</span></a></li>
+        <li><a href="#bangdan">站在草原望北京 <span>4</span></a></li>
+        <li><a href="#bangdan">荷塘月色 <span>5</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main">
+
+    <!-- 1 主题领域概览 -->
+    <section class="sec" id="gaishu" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Channel Overview</div>
+        <h2>广场舞教学都包含什么 <small>从一支舞的四层内容说起</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="overview">
+        <p>广场舞看起来是“跟着音乐跳”，实际上一支能带队的舞，至少要拆成四层内容：<b>完整示范</b>给出整体节奏与情绪，<b>慢速口令</b>把每一拍落到具体脚步，<b>分解动作</b>单独讲清转体、交叉步、手位这些容易卡住的地方，<b>队形编排</b>决定十几个人一起跳时谁走哪条线。轻舞小梅广场舞自频道的教学内容基本按这四层组织，学员可以先看示范判断喜不喜欢，再跟慢速口令学，最后用分解动作补细节。</p>
+        <p>从舞种看，社区舞队最常排练的方向大致分几类：<b>民族风</b>（映山红、又见山里红、站在草原望北京这类带地域旋律的曲子，动作幅度大、手位多）、<b>流行改编</b>（把流行歌曲配成 16 步或 32 步循环，节奏快、适合年轻一点的队员）、<b>健身操型</b>（强调心率与关节活动，动作重复度高、对膝盖友好）、<b>对跳与双人组合</b>（两人配合交换位置，适合成对排练）。不同方向对体能、场地和队员基础的要求差别挺大，选舞之前先看队里平均年龄和有没有膝踝旧伤，比看热度更实用。</p>
+        <p>当前值得关注的具体内容：秋季档舞曲合集已补到 42 首，其中《映山红》16 步慢速口令教学是本周点击最高的新内容；《又见山里红》的交叉步替换方案适合膝盖不适的队员；《站在草原望北京》新增了 8 人两列队形走位图；节拍训练板块上线了 128 BPM 与 96 BPM 两套计数口令，方便舞队统一喊拍。这些内容都围绕“能直接拿去排练”这个目标做，而不是只做观赏性示范。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="sec" id="jingxuan" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Featured</div>
+        <h2>精选教学内容 <small>本周值得先练的 8 支</small></h2>
+        <p class="sec-desc">按“上手难度 + 队形可复制性 + 音乐熟悉度”筛选，每支都标注了适合的队员基础。</p>
+        <div class="rule"></div>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/yingshanhong-jiaoxue01/400/300" width="400" height="300" loading="lazy" alt="映山红16步慢速口令教学封面">
+            <span class="card-badge">慢速口令</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zuixin">《映山红》16 步慢速口令教学</a></h3>
+            <div class="tags"><span class="tag">民族风</span><span class="tag">16 步</span><span class="tag gold">零基础友好</span></div>
+            <p class="card-note">把整支舞压到 96 BPM，逐拍喊“一二三四、转、并步”，转体段落单独放慢两遍。适合第一次带新队员排练的领队。</p>
+            <div class="card-meta"><span>11-25 更新</span><span class="hot">播放 4.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shanshanhong-cha01/400/300" width="400" height="300" loading="lazy" alt="又见山里红交叉步替换教学封面">
+            <span class="card-badge">分解动作</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zuixin">《又见山里红》交叉步替换方案</a></h3>
+            <div class="tags"><span class="tag">护膝版</span><span class="tag">交叉步</span><span class="tag">替换步法</span></div>
+            <p class="card-note">原版第 3 个八拍的交叉步改成侧点步，膝踝压力明显降低，整体观感不变。膝盖有旧伤的队员可以直接换这一版。</p>
+            <div class="card-meta"><span>11-23 更新</span><span class="hot">播放 3.6 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/caoyuan-duixing01/400/300" width="400" height="300" loading="lazy" alt="站在草原望北京8人队形走位图封面">
+            <span class="card-badge">队形编排</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zuixin">《站在草原望北京》8 人两列走位图</a></h3>
+            <div class="tags"><span class="tag">队形</span><span class="tag">8 人</span><span class="tag">换位示意</span></div>
+            <p class="card-note">用俯视图标出第 2、4 个八拍的换位路线，标注了容易撞位的三个节点，打印一张贴在排练场就能用。</p>
+            <div class="card-meta"><span>11-21 更新</span><span class="hot">收藏 1.2 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/zuiXuan-jiepai02/400/300" width="400" height="300" loading="lazy" alt="最炫民族风128BPM节拍训练封面">
+            <span class="card-badge">节拍训练</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zhinan">《最炫民族风》128 BPM 计数训练</a></h3>
+            <div class="tags"><span class="tag">节拍</span><span class="tag">喊拍口令</span><span class="tag">快歌</span></div>
+            <p class="card-note">纯口令 + 节拍器，不带动作，先让队员把“一嗒二嗒”喊稳。快歌踩不准拍子，多半是这一步没练。</p>
+            <div class="card-meta"><span>11-18 更新</span><span class="hot">播放 2.9 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/hetang-yueguang01/400/300" width="400" height="300" loading="lazy" alt="荷塘月色扇子手位教学封面">
+            <span class="card-badge">手位细节</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#jingxuan">《荷塘月色》扇子手位八式</a></h3>
+            <div class="tags"><span class="tag">扇子舞</span><span class="tag">手位</span><span class="tag">慢动作</span></div>
+            <p class="card-note">把扇子舞常见的开扇、合扇、绕腕、背扇八个手位单独拍成近景，手腕角度拍得很清楚，适合已经会走步的队员补细节。</p>
+            <div class="card-meta"><span>11-16 更新</span><span class="hot">播放 5.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/jianmeicao-xinlv01/400/300" width="400" height="300" loading="lazy" alt="中老年健身操型广场舞心率区间教学封面">
+            <span class="card-badge">健身操型</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zhinan">健身操型广场舞 20 分钟心率区间安排</a></h3>
+            <div class="tags"><span class="tag">健身操</span><span class="tag">心率</span><span class="tag">关节保护</span></div>
+            <p class="card-note">热身 4 分钟、主段 12 分钟、放松 4 分钟，用能边跳边说话作为强度参照。适合把广场舞当日常锻炼的队员。</p>
+            <div class="card-meta"><span>11-14 更新</span><span class="hot">播放 3.3 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shuangren-duikang01/400/300" width="400" height="300" loading="lazy" alt="双人对跳组合换位教学封面">
+            <span class="card-badge">双人组合</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#fenlei">双人对跳《山里红》换位八拍</a></h3>
+            <div class="tags"><span class="tag">对跳</span><span class="tag">双人</span><span class="tag">换位</span></div>
+            <p class="card-note">两人面对面起手，第 4 个八拍交换位置，重点讲清谁先动、视线往哪看。成对排练的舞队可以直接拆成四组练。</p>
+            <div class="card-meta"><span>11-11 更新</span><span class="hot">播放 1.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/paiLian-fangan01/400/300" width="400" height="300" loading="lazy" alt="社区舞队两周排练方案封面">
+            <span class="card-badge">排练方案</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#zhinan">社区舞队两周排练方案（新舞落地版）</a></h3>
+            <div class="tags"><span class="tag">排练</span><span class="tag">两周计划</span><span class="tag">领队用</span></div>
+            <p class="card-note">第一周只练走步与手位，第二周合音乐加队形，每天 40 分钟怎么分配写得比较细，附常见卡点处理办法。</p>
+            <div class="card-meta"><span>11-08 更新</span><span class="hot">收藏 9,600</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的舞曲或教学，试试“映山红”“慢速口令”“队形”等关键词。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="sec" id="zuixin" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Latest</div>
+        <h2>最新更新与排练动态 <small>11 月 25 日前后</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="feed">
+        <div class="feed-item">
+          <div class="feed-time"><b>今天 09:30</b>11-25</div>
+          <div class="feed-main">
+            <h4><a href="#jingxuan">《映山红》16 步慢速口令教学上线</a></h4>
+            <p>96 BPM 逐拍喊口令，转体段落放慢两遍，配套分解动作已同步更新。</p>
+          </div>
+          <span class="feed-tag new">新教学</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>今天 08:10</b>11-25</div>
+          <div class="feed-main">
+            <h4><a href="#fenlei">秋季舞曲合集补至 42 首</a></h4>
+            <p>新增《九儿》《珊瑚颂》两首慢板曲子，标注了适合的队形人数。</p>
+          </div>
+          <span class="feed-tag new">歌单更新</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>昨天 21:10</b>11-24</div>
+          <div class="feed-main">
+            <h4><a href="#jingxuan">《又见山里红》护膝替换版完成剪辑</a></h4>
+            <p>交叉步改侧点步，第 3 个八拍另附慢速对比，膝盖不适的队员可直接换。</p>
+          </div>
+          <span class="feed-tag">分解动作</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>昨天 16:40</b>11-24</div>
+          <div class="feed-main">
+            <h4><a href="#bangdan">本周热门榜单更新，映山红升至第一</a></h4>
+            <p>播放量与收藏量综合排序，前三名分别是映山红、又见山里红、最炫民族风。</p>
+          </div>
+          <span class="feed-tag">榜单</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-23 19:20</b></div>
+          <div class="feed-main">
+            <h4><a href="#zixun">社区舞队冬季排练场地安排讨论升温</a></h4>
+            <p>舞友在评论区集中讨论室内场地时段分配，附三条可执行的轮换办法。</p>
+          </div>
+          <span class="feed-tag">社区</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-22 10:05</b></div>
+          <div class="feed-main">
+            <h4><a href="#zhinan">节拍训练新增 96 BPM 慢板口令</a></h4>
+            <p>与 128 BPM 快歌口令配套，先慢后快，解决队员踩不准拍子的问题。</p>
+          </div>
+          <span class="feed-tag">节拍</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-21 15:30</b></div>
+          <div class="feed-main">
+            <h4><a href="#jingxuan">《站在草原望北京》8 人队形走位图发布</a></h4>
+            <p>俯视图标出第 2、4 个八拍换位路线，圈出三个易撞位节点。</p>
+          </div>
+          <span class="feed-tag">队形</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-18 09:00</b></div>
+          <div class="feed-main">
+            <h4><a href="#jingxuan">《最炫民族风》128 BPM 计数训练上线</a></h4>
+            <p>纯口令不带动作，先让队员把拍子喊稳，再合动作。</p>
+          </div>
+          <span class="feed-tag">节拍</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-16 14:15</b></div>
+          <div class="feed-main">
+            <h4><a href="#jingxuan">《荷塘月色》扇子手位八式近景版</a></h4>
+            <p>开扇、合扇、绕腕、背扇逐一近景拍摄，手腕角度看得清楚。</p>
+          </div>
+          <span class="feed-tag">手位</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-11 20:00</b></div>
+          <div class="feed-main">
+            <h4><a href="#fenlei">双人对跳《山里红》换位八拍发布</a></h4>
+            <p>面对面起手，第 4 个八拍交换位置，讲清谁先动、视线往哪看。</p>
+          </div>
+          <span class="feed-tag">对跳</span>
+        </div>
+        <div class="feed-item">
+          <div class="feed-time"><b>11-08 11:30</b></div>
+          <div class="feed-main">
+            <h4><a href="#zhinan">社区舞队两周排练方案更新</a></h4>
+            <p>每天 40 分钟怎么分配写得更细，附常见卡点处理办法。</p>
+          </div>
+          <span class="feed-tag">排练</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="sec" id="fenlei" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Categories</div>
+        <h2>按舞种与用途找内容 <small>8 个常用分类</small></h2>
+        <p class="sec-desc">分类按队员基础和排练场景划分，点进去是这个方向的合集页。</p>
+        <div class="rule"></div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="#jingxuan"><b>慢速口令教学</b><span>把整支舞压到 96 BPM 逐拍喊口令，新手跟练首选</span></a>
+        <a class="cat" href="#jingxuan"><b>分解动作教学</b><span>转体、交叉步、手位单独拆开讲，补细节用</span></a>
+        <a class="cat" href="#jingxuan"><b>队形编排示范</b><span>8 人、12 人、16 人换位路线与易撞位提示</span></a>
+        <a class="cat" href="#zhinan"><b>中老年健身舞曲</b><span>护膝改版、心率区间安排、关节友好型选曲</span></a>
+        <a class="cat" href="#jingxuan"><b>民族风广场舞</b><span>映山红、又见山里红一类旋律强、手位多的曲子</span></a>
+        <a class="cat" href="#zhinan"><b>节拍与步法训练</b><span>128 BPM 与 96 BPM 计数口令，先把拍子踩稳</span></a>
+        <a class="cat" href="#jingxuan"><b>双人/对跳组合</b><span>两人配合交换位置，成对排练用</span></a>
+        <a class="cat" href="#zhinan"><b>舞队排练方案</b><span>两周落地计划、每天 40 分钟怎么分配</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="sec" id="jiedu" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">In Depth</div>
+        <h2>民族风与健身操型广场舞，到底差在哪 <small>选舞之前的四个判断维度</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="deep">
+        <p>社区舞队选舞，最常见的分歧是“民族风好看但难学，健身操好学但不够出彩”。这个对立其实不准确——两者真正的差别在动作结构、节奏处理和对身体的要求上，弄清楚这三点，选舞就不再靠感觉。</p>
+
+        <h3>动作结构：循环步法 vs 段落叙事</h3>
+        <p>健身操型广场舞基本是<b>循环结构</b>：一个 8 拍或 16 拍的动作组合反复跳，中途只做方向或手位的小变化。这种结构对记忆负担小，队员跳错一拍也能很快跟回来。民族风则更接近<b>段落叙事</b>：前奏、主歌、副歌、尾声各有不同的动作主题，比如《映山红》副歌部分会加入连续转体和大幅手位，动作之间是“接续”关系而不是“重复”关系。</p>
+        <ul>
+          <li><b>循环结构</b>适合队员流动性大的舞队，新人随时能插进来。</li>
+          <li><b>段落结构</b>适合固定班底，排练周期通常需要两到三周。</li>
+          <li>混合型（主歌循环、副歌叙事）是现在最常见的折中做法，比如《又见山里红》就是主歌 16 步循环、副歌换段落。</li>
+        </ul>
+
+        <h3>节奏处理：卡拍方式决定了难不难</h3>
+        <p>同样 128 BPM 的曲子，动作落在“正拍”还是“反拍”，难度差一大截。落在正拍（每拍第一步）的舞，队员跟着鼓点走就行；落在反拍或切分的舞，需要先建立节奏感，否则整支舞会散。这也是为什么节拍训练板块要单独做 96 BPM 和 128 BPM 两套口令——先让队员把“一嗒二嗒”喊稳，再合动作，比直接跟音乐快得多。</p>
+        <blockquote><p>经验做法：新舞第一次合音乐前，先用口令走两遍不带音乐的步法。能整齐喊出拍子，合音乐基本不会乱。</p></blockquote>
+
+        <h3>身体要求：膝踝压力与上肢幅度</h3>
+        <p>民族风的手位多、上肢幅度大，看着累但下肢压力其实可控；真正对膝盖不友好的是频繁的交叉步、侧弓步和急停转身。健身操型为了维持心率，常安排连续小跳和原地踏步，落地冲击次数多。<b>有过膝踝旧伤的队员</b>，优先选上肢动作丰富、下肢以点步和并步为主的编排，或者直接用替换步法版本。</p>
+        <ol>
+          <li><b>看落地次数</b>：一支舞里连续小跳超过两个八拍，膝踝压力就明显上升。</li>
+          <li><b>看转身方向</b>：单侧连续转体容易造成不平衡，好的编排会左右交替。</li>
+          <li><b>看替换空间</b>：有护膝改版的舞，说明编排本身留了替换余地，更适合长期跳。</li>
+        </ol>
+
+        <h3>场合匹配：比赛、汇演还是日常锻炼</h3>
+        <p>同一个舞种，用途不同，判断标准也不同。参加社区汇演或比赛，评委看的是整齐度、队形变化和整体完成度，这时候选段落结构清晰、有队形走位的民族风更占优势；日常锻炼则要看能不能长期坚持，动作重复度高、音乐熟悉的健身操型反而更容易坚持下来。不少舞队的做法是“一慢一快”两支舞并行：慢板练细节和队形，快板练体能和节奏。</p>
+        <p>另外要提醒一点：网上流传的“难度分级”参考价值有限，因为同一支舞在不同队伍里的完成度差别很大。更可靠的方法是拿队伍里基础最弱的两三名队员做参照——如果她们能在两周内跟上慢速口令版，这支舞对整支队伍就算合适。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="sec" id="zhinan" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Guide</div>
+        <h2>跟练顺序与选舞判断 <small>第一次接触怎么开始</small></h2>
+        <p class="sec-desc">这里讲的是内容消费顺序，不是页面操作。按这个顺序走，能少走很多弯路。</p>
+        <div class="rule"></div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>先看完整示范，只判断喜不喜欢</h4>
+          <p>不要一上来就学分解。先完整看一遍，感受音乐和整体风格，判断这支舞适不适合自己队伍的场合。这一步花两分钟，能省掉后面两小时的返工。</p>
+        </div>
+        <div class="step">
+          <h4>用慢速口令版走一遍全程</h4>
+          <p>96 BPM 的口令版会把每一拍落到具体脚步。第一遍跟不上是正常的，重点是记住动作的先后顺序，而不是跳得好看。</p>
+        </div>
+        <div class="step">
+          <h4>卡住的地方回到分解动作</h4>
+          <p>转体、交叉步、手位这三类最容易卡。分解动作单独拍近景和慢动作，看一遍比反复跟整段有效得多。</p>
+        </div>
+        <div class="step">
+          <h4>节拍不稳就先练计数口令</h4>
+          <p>如果队员总是踩不准拍子，问题多半不在动作，而在节奏。先用 96 BPM 口令把拍子喊稳，再换 128 BPM。</p>
+        </div>
+        <div class="step">
+          <h4>合音乐，再排队形</h4>
+          <p>动作能跟着音乐走完整之后再加队形。队形走位图上标了易撞位节点，排练前打印一张，比现场比划效率高。</p>
+        </div>
+        <div class="step">
+          <h4>按两周节奏推进，不要赶</h4>
+          <p>第一周走步与手位，第二周合音乐加队形。每天 40 分钟，比一次练两小时更容易形成肌肉记忆。</p>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top:26px">
+        <h2 style="font-size:17px">两类常被拿来比较的内容</h2>
+      </div>
+      <div class="compare">
+        <div class="compare-col">
+          <h4>慢速口令教学</h4>
+          <ul>
+            <li>整支舞降到 96 BPM，逐拍喊口令</li>
+            <li>适合零基础和刚加入的新队员</li>
+            <li>重点解决“记不住顺序”</li>
+            <li>缺点：节奏慢，练久了容易失去乐感</li>
+            <li>建议课时占比：新舞前三天为主</li>
+          </ul>
+        </div>
+        <div class="compare-col b">
+          <h4>完整示范 + 分解动作</h4>
+          <ul>
+            <li>原速示范，另配局部近景慢放</li>
+            <li>适合已有基础的队员补细节</li>
+            <li>重点解决“动作不到位、不好看”</li>
+            <li>缺点：对记忆力要求高，新手容易放弃</li>
+            <li>建议课时占比：第二周起为主</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="sec" id="wenda" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2>舞友常问的 6 个问题 <small>关于更新、难度与选舞</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="faq">
+        <details class="fq" open>
+          <summary>广场舞教学一般多久更新一次？</summary>
+          <div class="ans"><p>轻舞小梅广场舞自频道的固定节奏是每周三、周六各更新一次：周三上新慢速口令教学，周六上完整示范加队形。遇到节日汇演或热门曲子，会临时加更。11 月 25 日这次属于临时加更，因为《映山红》口令版问的人特别多。</p></div>
+        </details>
+        <details class="fq">
+          <summary>第一次接触广场舞，从哪支舞开始比较好？</summary>
+          <div class="ans"><p>建议从 16 步循环结构的慢板开始，比如《映山红》16 步慢速口令版。这类舞动作重复多、段落少，跟两遍就能走完整。不要一上来挑副歌有大段转体的曲子，容易在第一个八拍就放弃。</p></div>
+        </details>
+        <details class="fq">
+          <summary>民族风广场舞和健身操型广场舞有什么区别？</summary>
+          <div class="ans"><p>主要差在动作结构：民族风多为段落叙事，前奏、主歌、副歌动作各不相同，上肢手位多；健身操型多为循环结构，动作反复、强调心率，下肢落地次数更多。选哪类取决于队伍是准备汇演还是日常锻炼。</p></div>
+        </details>
+        <details class="fq">
+          <summary>膝盖不太好，还能跳广场舞吗？</summary>
+          <div class="ans"><p>可以，但要避开连续小跳和频繁交叉步。优先选有替换步法版本的编排，比如《又见山里红》护膝版把交叉步改成侧点步。跳之前做 4 分钟热身，跳完做下肢拉伸，比选哪支舞更重要。</p></div>
+        </details>
+        <details class="fq">
+          <summary>队形编排里最容易出问题的地方是什么？</summary>
+          <div class="ans"><p>换位段落。两队交叉走位时，如果没有人先动、视线方向不统一，很容易撞在一起。看队形走位图时重点看两处：谁先迈步、换位时眼睛看哪。这两点统一了，撞位基本不会发生。</p></div>
+        </details>
+        <details class="fq">
+          <summary>怎么判断一支舞值不值得花两周去排练？</summary>
+          <div class="ans"><p>拿队里基础最弱的两三名队员做参照：如果她们能在两周内跟上慢速口令版，这支舞对整支队伍就算合适。另外看有没有护膝改版和队形图——有这两样，说明编排留了调整空间，长期跳更省事。</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="sec" id="pinglun" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Community</div>
+        <h2>舞友评论 <small>来自排练场和客厅的真实反馈</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="cm-grid">
+        <div class="cm"><div class="cm-top"><span class="avatar">梅</span><span class="cm-name">梅香如故</span><span class="cm-time">今天 10:12</span></div><span class="ref">映山红 16 步</span><p>口令版太实用了，我们队平均年龄 58 岁，跟着喊拍子走了三遍就顺下来了。转体那段放慢两遍是关键。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">李</span><span class="cm-name">李姐爱跳舞</span><span class="cm-time">今天 09:40</span></div><span class="ref">又见山里红</span><p>护膝版换得好，原来那个交叉步我跳完膝盖要酸两天，侧点步版本跳完没事。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">王</span><span class="cm-name">老王家的舞队</span><span class="cm-time">今天 08:55</span></div><span class="ref">队形编排</span><p>走位图打印出来贴在排练场墙上，比我自己在地上画线清楚多了。第 4 个八拍那个换位节点确实容易撞。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">陈</span><span class="cm-name">陈阿姨 1958</span><span class="cm-time">昨天 21:30</span></div><span class="ref">荷塘月色</span><p>扇子手位讲得细，但我手腕不太灵活，绕腕那个动作练了几天还是别扭，希望以后能出个手腕热身的小节。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">张</span><span class="cm-name">张老师带舞</span><span class="cm-time">昨天 19:05</span></div><span class="ref">排练方案</span><p>两周方案拿来直接用，第一周只练走步和手位这个思路很对，以前我们第一周就想合音乐，结果一直返工。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">刘</span><span class="cm-name">刘家小院</span><span class="cm-time">昨天 16:22</span></div><span class="ref">节拍训练</span><p>128 BPM 那套口令对快歌很有用，我们队之前跳最炫民族风总是后半段散，练了两周拍子稳多了。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">赵</span><span class="cm-name">赵姐 66</span><span class="cm-time">11-24 14:10</span></div><span class="ref">秋季舞曲合集</span><p>秋季合集补到 42 首挺好的，就是希望慢板能再多一点，我们队年纪偏大，快歌跟不上。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">周</span><span class="cm-name">周末舞起来</span><span class="cm-time">11-23 20:45</span></div><span class="ref">站在草原望北京</span><p>8 人两列这个队形适合我们，人数刚好。就是换位那一段如果队员身高差得多，视觉上会有点乱。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">吴</span><span class="cm-name">吴大姐广场队</span><span class="cm-time">11-23 11:18</span></div><span class="ref">健身操型</span><p>心率区间这个说法第一次看到，按能边跳边说话来控制强度，确实比闷头跳一小时后腰酸要好。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">郑</span><span class="cm-name">郑家三姐妹</span><span class="cm-time">11-22 21:00</span></div><span class="ref">双人对跳</span><p>对跳那个谁先动讲得很清楚，我们四个人拆成两组练，第二天就能合上了。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">孙</span><span class="cm-name">孙阿姨爱热闹</span><span class="cm-time">11-21 18:36</span></div><span class="ref">最炫民族风</span><p>说实话快歌我不太跟得上，但口令训练帮了大忙。现在能跟着喊拍子走了，虽然还是慢半拍。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">何</span><span class="cm-name">何老师傅</span><span class="cm-time">11-20 09:50</span></div><span class="ref">深度解析</span><p>循环结构和段落结构这个区分讲得挺到位。我们队新人多，确实更适合循环结构的舞。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">马</span><span class="cm-name">马兰花开</span><span class="cm-time">11-19 15:25</span></div><span class="ref">映山红</span><p>副歌那段连续转体我练了三天才顺，建议在分解动作里把转体的重心变化再讲细一点。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">黄</span><span class="cm-name">黄姐的舞队</span><span class="cm-time">11-18 20:02</span></div><span class="ref">队形编排</span><p>12 人队形什么时候出？我们现在正好 12 个人，8 人的用不上。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">林</span><span class="cm-name">林间小路</span><span class="cm-time">11-17 10:40</span></div><span class="ref">护膝版</span><p>替换步法这个思路很好，但不是每支舞都有护膝版，希望以后新舞能默认带一个。</p></div>
+        <div class="cm"><div class="cm-top"><span class="avatar">徐</span><span class="cm-name">徐阿姨 62</span><span class="cm-time">11-15 19:15</span></div><span class="ref">荷塘月色</span><p>扇子舞好看是好看，就是道具贵。有没有不用扇子的版本？</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="sec" id="zixun" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">News</div>
+        <h2>舞队资讯 <small>社区排练与内容动态</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/dongji-changdi01/600/400" width="600" height="400" loading="lazy" alt="社区舞队冬季室内排练场地安排">
+          <div class="news-body">
+            <div class="news-date">2026-11-25</div>
+            <h4><a href="#zixun">社区舞队冬季室内场地时段分配方案公布</a></h4>
+            <p>多个社区活动室开始执行冬季轮换时段，每晚分两场，舞队需提前一周登记，附三条减少争抢的实操办法。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/qiuji-wuqu02/600/400" width="600" height="400" loading="lazy" alt="秋季舞曲合集补至42首">
+          <div class="news-body">
+            <div class="news-date">2026-11-24</div>
+            <h4><a href="#jingxuan">秋季舞曲合集扩至 42 首，慢板占比提升</a></h4>
+            <p>新增《九儿》《珊瑚颂》两首慢板，整体慢板比例从三成提到四成，照顾年龄偏大的队伍。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/huxiban-fangan03/600/400" width="600" height="400" loading="lazy" alt="护膝改版成为新舞标配讨论">
+          <div class="news-body">
+            <div class="news-date">2026-11-22</div>
+            <h4><a href="#zhinan">护膝改版是否该成为新舞标配，舞友讨论升温</a></h4>
+            <p>评论区多数意见支持默认提供替换步法，理由是队员年龄结构在变化，编排留余地比事后改更省事。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiepai-xunlian04/600/400" width="600" height="400" loading="lazy" alt="节拍训练新增96BPM口令">
+          <div class="news-body">
+            <div class="news-date">2026-11-20</div>
+            <h4><a href="#zhinan">节拍训练板块新增 96 BPM 慢板口令</a></h4>
+            <p>与原有 128 BPM 快歌口令配套，形成先慢后快的训练路径，解决快歌后半段易散的问题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duixing-8ren05/600/400" width="600" height="400" loading="lazy" alt="8人队形走位图使用反馈">
+          <div class="news-body">
+            <div class="news-date">2026-11-18</div>
+            <h4><a href="#jingxuan">8 人队形走位图被多支舞队采用，撞位问题减少</a></h4>
+            <p>俯视图标出换位路线后，排练现场反复走位的时间明显缩短，有队伍反馈“一张图省半小时”。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/huiyan-pingfen06/600/400" width="600" height="400" loading="lazy" alt="社区汇演评分维度讨论">
+          <div class="news-body">
+            <div class="news-date">2026-11-12</div>
+            <h4><a href="#jiedu">社区汇演评分更看整齐度，队形权重上升</a></h4>
+            <p>多场社区汇演的评分表显示，整齐度与队形变化合计占比过半，动作难度权重反而在下降。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="sec" id="tuijian" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Related</div>
+        <h2>延伸方向 <small>练完当前这支可以接着看</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="tagcloud">
+        <a href="#fenlei">扇子舞基础手位 <b>8 式</b></a>
+        <a href="#zhinan">慢板舞曲选曲思路</a>
+        <a href="#jingxuan">双人对跳换位技巧</a>
+        <a href="#fenlei">16 步循环舞入门</a>
+        <a href="#zhinan">节拍器与喊拍配合</a>
+        <a href="#jingxuan">12 人队形编排</a>
+        <a href="#jiedu">民族风手位幅度控制</a>
+        <a href="#zhinan">膝踝保护热身流程</a>
+      </div>
+    </section>
+
+    <!-- 11 热门榜单 -->
+    <section class="sec" id="bangdan" data-anchor>
+      <div class="sec-head">
+        <div class="sec-kicker">Ranking</div>
+        <h2>本周热门舞曲榜 <small>综合播放与收藏，11-25 更新</small></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="rank">
+        <div class="rank-row">
+          <span class="rank-no">1</span>
+          <div class="rank-name"><b>映山红</b><span>民族风 · 16 步 · 96 BPM</span></div>
+          <div class="rank-bar"><i style="width:96%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">2</span>
+          <div class="rank-name"><b>又见山里红</b><span>民族风 · 护膝改版已上线</span></div>
+          <div class="rank-bar"><i style="width:88%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">3</span>
+          <div class="rank-name"><b>最炫民族风</b><span>流行改编 · 128 BPM</span></div>
+          <div class="rank-bar"><i style="width:81%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">4</span>
+          <div class="rank-name"><b>站在草原望北京</b><span>民族风 · 8 人队形图</span></div>
+          <div class="rank-bar"><i style="width:74%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">5</span>
+          <div class="rank-name"><b>荷塘月色</b><span>扇子舞 · 手位八式</span></div>
+          <div class="rank-bar"><i style="width:69%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">6</span>
+          <div class="rank-name"><b>九儿</b><span>慢板 · 情感型</span></div>
+          <div class="rank-bar"><i style="width:57%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">7</span>
+          <div class="rank-name"><b>山里红（对跳版）</b><span>双人组合 · 换位八拍</span></div>
+          <div class="rank-bar"><i style="width:48%"></i></div>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">8</span>
+          <div class="rank-name"><b>珊瑚颂</b><span>慢板 · 上肢为主</span></div>
+          <div class="rank-bar"><i style="width:41%"></i></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 48 48" role="img" aria-label="轻舞小梅品牌图形">
+            <circle cx="24" cy="24" r="22" fill="#9e2444"/>
+            <path d="M24 12c3.2 3.6 5 7 5 10.4 0 3.1-2.2 5.6-5 5.6s-5-2.5-5-5.6c0-3.4 1.8-6.8 5-10.4z" fill="#fbe3ea"/>
+            <path d="M14 27c3 .4 5.6 1.6 7.3 3.3M34 27c-3 .4-5.6 1.6-7.3 3.3" stroke="#f6d79b" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <circle cx="24" cy="32.6" r="3.1" fill="#f6d79b"/>
+          </svg>
+          <b>轻舞小梅广场舞自频道</b>
+        </div>
+        <p class="foot-about">社区舞队领队小梅的原创广场舞教学内容站，专注慢速口令、分解动作与队形编排，把一支舞拆成能直接排练的四层内容。</p>
+      </div>
+      <div>
+        <h4>教学内容</h4>
+        <ul>
+          <li><a href="#jingxuan">慢速口令教学</a></li>
+          <li><a href="#jingxuan">分解动作教学</a></li>
+          <li><a href="#jingxuan">队形编排示范</a></li>
+          <li><a href="#zhinan">节拍与步法训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>舞种分类</h4>
+        <ul>
+          <li><a href="#fenlei">民族风广场舞</a></li>
+          <li><a href="#zhinan">中老年健身舞曲</a></li>
+          <li><a href="#jingxuan">双人/对跳组合</a></li>
+          <li><a href="#zhinan">舞队排练方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#zuixin">最新更新</a></li>
+          <li><a href="#bangdan">热门榜单</a></li>
+          <li><a href="#pinglun">舞友评论</a></li>
+          <li><a href="#wenda">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <p>内容说明：本页教学条目、播放量、收藏量与榜单数据为频道内示例统计，用于展示内容结构。<span>更新节奏：每周三、周六</span></p>
+      <p>© 2026 轻舞小梅广场舞自频道 · 教学与编排内容归频道所有</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 移动端导航：把主导航临时展开成抽屉式列表 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.querySelector('.nav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+      if(!open){
+        nav.style.display = 'flex';
+        nav.style.position = 'absolute';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.top = '100%';
+        nav.style.flexDirection = 'column';
+        nav.style.alignItems = 'stretch';
+        nav.style.background = '#fff';
+        nav.style.borderBottom = '1px solid #e8dde1';
+        nav.style.boxShadow = '0 12px 24px rgba(88,32,48,.12)';
+        nav.style.padding = '8px';
+        nav.style.gap = '2px';
+        nav.style.maxHeight = '60vh';
+        nav.style.overflow = 'auto';
+        Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){
+          a.style.padding = '10px 12px';
+          a.style.fontSize = '14.5px';
+        });
+        nav.addEventListener('click', closeNav);
+      } else {
+        closeNav();
+      }
+    });
+    function closeNav(){
+      menuBtn.setAttribute('aria-expanded','false');
+      nav.style.display = '';
+      nav.style.position = '';
+      nav.style.left = '';
+      nav.style.right = '';
+      nav.style.top = '';
+      nav.style.flexDirection = '';
+      nav.style.alignItems = '';
+      nav.style.background = '';
+      nav.style.borderBottom = '';
+      nav.style.boxShadow = '';
+      nav.style.padding = '';
+      nav.style.gap = '';
+      nav.style.maxHeight = '';
+      nav.style.overflow = '';
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){
+        a.style.padding = '';
+        a.style.fontSize = '';
+      });
+      nav.removeEventListener('click', closeNav);
+    }
+  }
+
+  /* 本地搜索：筛选精选卡片与动态条目，无结果给出反馈 */
+  var input = document.getElementById('q');
+  var btn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#jingxuan .card'));
+  var feeds = Array.prototype.slice.call(document.querySelectorAll('#zuixin .feed-item'));
+  var noResult = document.getElementById('noResult');
+
+  function doSearch(){
+    var kw = (input.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.classList.remove('hidden'); });
+      feeds.forEach(function(f){ f.classList.remove('hidden'); });
+      noResult.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var t = c.textContent.toLowerCase();
+      var m = t.indexOf(kw) > -1;
+      c.classList.toggle('hidden', !m);
+      if(m) hit++;
+    });
+    feeds.forEach(function(f){
+      var t = f.textContent.toLowerCase();
+      var m = t.indexOf(kw) > -1;
+      f.classList.toggle('hidden', !m);
+      if(m) hit++;
+    });
+    noResult.classList.toggle('show', hit === 0);
+  }
+  if(btn && input){
+    btn.addEventListener('click', doSearch);
+    input.addEventListener('input', function(){
+      if(input.value.trim() === ''){ doSearch(); }
+    });
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+})();
+</script>
+</body>
+                                                      </html>
